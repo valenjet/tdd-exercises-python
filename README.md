@@ -3,7 +3,7 @@ This repository is a starter project for our exercises.
 
 You will need an IDE like [Visual Studio Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/)
 
-You will need Python 3.10+ and `pytest` 8+ 
+You will need Python 3.11+ and `pytest` 8+ 
 
 NOTE: pytest is a third-party library, and you should use a virtual environment and `pip` to install it.
 [Read here to learn how to use a virtual environment](VIRTUALENV.md)
