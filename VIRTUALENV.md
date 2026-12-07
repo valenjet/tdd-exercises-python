@@ -3,7 +3,12 @@
 You will want to use the *venv* module to create a “virtual environment”, with an independent set of Python packages installed in the project directory.
 https://docs.python.org/3/library/venv.html
 
-Confirm the Python version with `python --version`
+Confirm the Python version with 
+```
+python --version
+```
+
+You should see something like this:
 ```zsh
 Python 3.11.7
 ```
@@ -16,7 +21,10 @@ Python 3.11.7
 
 ## 2. Create and activate the virtual environment
 
-Create the virtual environment with `python -m venv .venv`
+Create the virtual environment with:
+```
+python -m venv .venv
+```
 
 ### Activate on macOS and Linux
 
@@ -30,9 +38,18 @@ Activate on Windows with `.venv\Scripts\activate.bat`
 
 ## 3. Use pip to install pytest
 
-Confirm pip version by running `pip --version`
-```zsh
-pip 24.0 from /Users/ ... /tdd-exercises-python/.venv/lib/python3.11/site-packages/pip (python 3.11)
+Confirm pip version by running:
+```
+pip --version
+```
+
+You should see output like this:
+> pip 24.0 from /Users/ ... /tdd-exercises-python/.venv/lib/python3.11/site-packages/pip (python 3.11)
+
+
+You can upgrade pip by running:
+```
+pip install --upgrade pip
 ```
 
 Install pytest by running `pip install pytest`
@@ -46,7 +63,7 @@ pytest 8.1.1
 
 Run pytest with the following command:
 ```zsh
-$ pytest getting_started
+pytest getting_started
 ```
 
 You should get 1 failing test with the message: "You are all set!"
