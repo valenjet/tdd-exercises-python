@@ -46,7 +46,7 @@ pytest 8.1.1
 
 Run pytest with the following command:
 ```zsh
-$ pytest
+$ pytest getting_started
 ```
 
 You should get 1 failing test with the message: "You are all set!"
