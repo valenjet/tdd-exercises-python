@@ -3,15 +3,13 @@
 You will want to use the *venv* module to create a “virtual environment”, with an independent set of Python packages installed in the project directory.
 https://docs.python.org/3/library/venv.html
 
-Confirm the Python version with 
-```
+Confirm the Python version with this command:
+```zsh
 python --version
 ```
 
-You should see something like this:
-```zsh
-Python 3.11.7
-```
+You should see output like this:
+> Python 3.11.7
 
 **NOTE:** On a lot of Linux distributions and on macOS, `python` is Python 2. `python3` is Python 3. In other installations, `python` is a command alias for `python3`. We’ll always be using `python3`, but will shorten it to `python`. If you couldn't confirm the Python version, try with `python3 --version`.
 
@@ -21,43 +19,54 @@ Python 3.11.7
 
 ## 2. Create and activate the virtual environment
 
-Create the virtual environment with:
-```
+Create the virtual environment with this command:
+```zsh
 python -m venv .venv
 ```
 
 ### Activate on macOS and Linux
 
-Activate the virtual environment with `source .venv/bin/activate`
+Activate the virtual environment with this command:
+```zsh
+source .venv/bin/activate
+```
 
 ### Activate on Windows
 
-Activate on Windows with `.venv\Scripts\activate.bat`
+Activate on Windows with this command:
+```zsh
+.venv\Scripts\activate.bat
+```
 
 **NOTE:** To activate on Windows with PowerShell use `.venv\Scripts\Activate.ps1`
 
 ## 3. Use pip to install pytest
 
-Confirm pip version by running:
-```
+Confirm pip version by running this command:
+```zsh
 pip --version
 ```
 
 You should see output like this:
 > pip 24.0 from /Users/ ... /tdd-exercises-python/.venv/lib/python3.11/site-packages/pip (python 3.11)
 
-
-You can upgrade pip by running:
-```
+You can upgrade pip by running this command:
+```zsh
 pip install --upgrade pip
 ```
 
-Install pytest by running `pip install pytest`
-
-Confirm the pytest version by running `pytest --version`
+Install pytest by running this command:
 ```zsh
-pytest 8.1.1
+pip install pytest
 ```
+
+Confirm the pytest version by running this command:
+```zsh
+pytest --version
+```
+
+You should see output like this:
+> pytest 8.1.1
 
 ## 4. Run the testing framework
 
